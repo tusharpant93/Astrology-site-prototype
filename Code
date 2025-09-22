@@ -1,0 +1,17 @@
+cd astrology-site
+
+# initialize git
+git init
+
+# add your new GitHub repo as the remote
+git remote add origin https://github.com/tusharpant93/astrology-site.git
+
+# add all project files
+git add .
+
+# make your first commit
+git commit -m "Initial commit - Astrology site prototype"
+
+# push code to GitHub
+git branch -M main
+git push -u origin main
